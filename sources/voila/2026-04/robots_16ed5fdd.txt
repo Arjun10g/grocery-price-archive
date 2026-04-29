@@ -1,0 +1,17 @@
+User-agent: *
+Disallow: /sso-login
+Disallow: /content/dp
+Disallow: /content/dp/
+
+# Internal URLs
+Disallow: /api/
+Disallow: /events/
+
+# http://www.pinterest.com/bot.html
+User-agent: Pinterestbot
+Crawl-delay: 1
+Disallow: /api/v5/products/search
+Disallow: /api/v4/products/search
+Disallow: /products/search
+
+Sitemap: https://voila.ca/sitemaps/sitemap_index.xml
